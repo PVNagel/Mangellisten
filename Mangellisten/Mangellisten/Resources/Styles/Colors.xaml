@@ -6,6 +6,14 @@
 
     <!-- Note: For Android please see also Platforms\Android\Resources\values\colors.xml -->
 
+    <!--Odense Zoo Colors-->
+    <Color x:Key="OdenseZooGreen">#5ca852</Color>
+    <Color x:Key="OdenseZooRed">#c8252e</Color>
+    <Color x:Key="OdenseZooLightGreen">#e3edcf</Color>
+    <Color x:Key="OdenseZooDarkGreen">#298d42</Color>
+    <Color x:Key="OdenseZooOrange">#e3a95c</Color>
+    <Color x:Key="OdenseZooBlackPearl">#002e24</Color>
+
     <Color x:Key="Primary">#512BD4</Color>
     <Color x:Key="PrimaryDark">#ac99ea</Color>
     <Color x:Key="PrimaryDarkText">#242424</Color>
